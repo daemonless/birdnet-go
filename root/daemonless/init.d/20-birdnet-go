@@ -1,5 +1,20 @@
 #!/bin/sh
-# Ensure /config and cache directory exist and are owned by bsd.
+# Ensure /config and cache exist, and synthesize /proc/cpuinfo when linprocfs
+# is not mounted so unpatched OpenVINO builds do not spin on cpuinfo.eof().
 
 mkdir -p /config/cache
 chown -R bsd:bsd /config
+
+if [ ! -s /proc/cpuinfo ]; then
+    mkdir -p /proc 2>/dev/null || true
+    ncpu=$(sysctl -n hw.ncpu 2>/dev/null || echo 1)
+    model=$(sysctl -n hw.model 2>/dev/null || echo "FreeBSD CPU")
+    if (: > /proc/cpuinfo) 2>/dev/null; then
+        i=0
+        while [ "$i" -lt "$ncpu" ]; do
+            printf 'processor\t: %d\nmodel name\t: %s\nphysical id\t: 0\ncore id\t\t: %d\n\n' \
+                "$i" "$model" "$i" >> /proc/cpuinfo
+            i=$((i + 1))
+        done
+    fi
+fi

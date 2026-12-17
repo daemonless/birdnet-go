@@ -24,29 +24,55 @@ This image compiles BirdNET-Go with OpenVINO (`-tags notflite,noembed,openvino`)
 and bundles ONNX Runtime, FFmpeg, Intel Compute Runtime (`intel-compute-runtime`),
 Level Zero, and OpenCL ICD. By default, inference runs on CPU and works on any host.
 
-To offload inference to an Intel iGPU on FreeBSD:
+To offload inference to an Intel Gen12+ iGPU (such as Alder Lake-N N95/N100)
+on FreeBSD:
 
-1. Enable the Intel DRM driver on the host:
-   ```
-   pkg install drm-kmod
+1. Install the matching kernel DRM driver from `FreeBSD-ports-kmods` and
+   load `i915kms` on the host:
+   ```sh
+   pkg install -r FreeBSD-ports-kmods drm-66-kmod gpu-firmware-intel-kmod-alderlake
    sysrc kld_list+="i915kms"
    kldload i915kms
+   ls -la /dev/dri
    ```
 
-2. Expose `/dev/dri` and `/dev/drm` to the jail in `/etc/devfs.rules`:
-   ```
+2. Expose `/dev/dri` (`0755`) and `/dev/drm/*` (`0666`) to container jails
+   in `/etc/devfs.rules` and restart `devfs` (Podman on FreeBSD mounts
+   `/dev` with ruleset `4`; AppJail templates can reference `61182`):
+   ```ini
+   [devfsrules_jail=4]
+   add include $devfsrules_hide_all
+   add include $devfsrules_unhide_basic
+   add include $devfsrules_unhide_login
+   add path fuse unhide
+   add path zfs unhide
+   add path 'bpf*' unhide
+   add path 'dri' unhide mode 0755
+   add path 'dri/*' unhide mode 0666
+   add path 'drm' unhide mode 0755
+   add path 'drm/*' unhide mode 0666
+
    [devfsrules_jails_gpu=61182]
    add include $devfsrules_hide_all
    add include $devfsrules_unhide_basic
    add include $devfsrules_unhide_login
    add path 'bpf*' unhide
-   add path 'dri' unhide
+   add path 'dri' unhide mode 0755
    add path 'dri/*' unhide mode 0666
-   add path 'drm*' unhide mode 0666
+   add path 'drm' unhide mode 0755
+   add path 'drm/*' unhide mode 0666
+   ```
+   ```sh
+   service devfs restart
    ```
 
-3. Pass `--annotation org.freebsd.jail.devfs_ruleset=61182` to Podman
-   (or select the GPU devfs ruleset in AppJail / Fjord).
+3. Enable OpenVINO GPU in `/config/config.yaml` (or in the BirdNET-Go Web UI
+   under **Settings -> BirdNET Model**):
+   ```yaml
+   birdnet:
+     backend: openvino
+     openvinodevice: gpu
+   ```
 
 ## Prerequisites
 
