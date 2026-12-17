@@ -1,0 +1,13 @@
+#!/bin/sh
+# Start birdnet-go; /init has already dropped to the run user.
+
+export HOME=/config
+export XDG_CONFIG_HOME=/config
+export XDG_DATA_HOME=/config
+export XDG_CACHE_HOME=/config/cache
+
+cd /config
+if [ -f /config/config.yaml ]; then
+    exec /usr/local/bin/birdnet-go -c /config/config.yaml serve ${BIRDNET_ARGS:-}
+fi
+exec /usr/local/bin/birdnet-go serve ${BIRDNET_ARGS:-}

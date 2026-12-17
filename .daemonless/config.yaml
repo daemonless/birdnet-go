@@ -1,0 +1,20 @@
+# dbuild configuration file
+# Full reference: https://github.com/daemonless/dbuild
+
+build:
+  architectures:
+    - amd64
+  variants:
+    - tag: pkg-latest
+      containerfile: Containerfile.pkg
+      # openvino and intel-compute-runtime are in FreeBSD latest; alias pkg and latest until quarterly picks up audio/birdnet-go.
+      aliases: ["pkg", "latest"]
+      default: true
+      args:
+        BASE_VERSION: "15-latest"
+      tag_desc: "**FreeBSD Latest**. Built with OpenVINO, Intel GPU Compute Runtime (Level Zero / OpenCL), ONNX Runtime, and FFmpeg."
+
+cit:
+  mode: health
+  port: 8080
+  health: /api/v2/health

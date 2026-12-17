@@ -1,0 +1,5 @@
+#!/bin/sh
+# Ensure /config and cache directory exist and are owned by bsd.
+
+mkdir -p /config/cache
+chown -R bsd:bsd /config
