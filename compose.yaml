@@ -1,0 +1,72 @@
+name: birdnet-go
+
+x-daemonless:
+  title: "BirdNET-Go"
+  icon: ":material-bird:"
+  category: "Media & Photos"
+  description: "Self-hosted realtime soundscape analyzer for birds and wildlife powered by BirdNET, ONNX Runtime, and OpenVINO."
+  upstream_url: "https://github.com/tphakala/birdnet-go"
+  web_url: "https://github.com/tphakala/birdnet-go"
+  freshports_url: "https://www.freshports.org/audio/birdnet-go/"
+  user: "bsd"
+  mlock: false
+  appjail: true
+  community: "Discord:https://discord.gg/Kb9tkhecZT"
+  notes: |
+    ## Hardware Acceleration (Intel iGPU via OpenVINO)
+
+    This image compiles BirdNET-Go with OpenVINO (`-tags notflite,noembed,openvino`)
+    and bundles ONNX Runtime, FFmpeg, Intel Compute Runtime (`intel-compute-runtime`),
+    Level Zero, and OpenCL ICD. By default, inference runs on CPU and works on any host.
+
+    To offload inference to an Intel iGPU on FreeBSD:
+
+    1. Enable the Intel DRM driver on the host:
+       ```
+       pkg install drm-kmod
+       sysrc kld_list+="i915kms"
+       kldload i915kms
+       ```
+
+    2. Expose `/dev/dri` and `/dev/drm` to the jail in `/etc/devfs.rules`:
+       ```
+       [devfsrules_jails_gpu=61182]
+       add include $devfsrules_hide_all
+       add include $devfsrules_unhide_basic
+       add include $devfsrules_unhide_login
+       add path 'bpf*' unhide
+       add path 'dri' unhide
+       add path 'dri/*' unhide mode 0666
+       add path 'drm*' unhide mode 0666
+       ```
+
+    3. Pass `--annotation org.freebsd.jail.devfs_ruleset=61182` to Podman
+       (or select the GPU devfs ruleset in AppJail / Fjord).
+
+  docs:
+    env:
+      PUID: "User ID for the application process"
+      PGID: "Group ID for the application process"
+      TZ: "Timezone for the container"
+      BIRDNET_ARGS: "Optional extra arguments passed to birdnet-go serve"
+    volumes:
+      /config: "Configuration (config.yaml), SQLite detections database, models, and recorded clips"
+    ports:
+      8080: "Web UI and REST/SSE API"
+
+services:
+  birdnet-go:
+    image: ghcr.io/daemonless/birdnet-go:latest
+    container_name: birdnet-go
+    restart: unless-stopped
+
+    environment:
+      - PUID=1000
+      - PGID=1000
+      - TZ=UTC
+
+    volumes:
+      - /path/to/containers/birdnet-go/config:/config
+
+    ports:
+      - 8080:8080
