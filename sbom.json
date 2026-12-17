@@ -1,0 +1,1714 @@
+{
+  "generated": "2026-12-17T17:53:28Z",
+  "image": "birdnet-go",
+  "tags": {
+    "pkg-latest": {
+      "app_version": "20261122",
+      "arch": "amd64",
+      "generated": "2026-12-17T17:51:30Z",
+      "packages": {
+        "dotnet": [],
+        "freebsd": [
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-audit-lib",
+            "version": "15.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-blocklist",
+            "version": "15.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-bzip2-lib",
+            "version": "15.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-certctl",
+            "version": "15.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-clibs",
+            "version": "15.1p4"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-clibs-lib32",
+            "version": "15.1p4"
+          },
+          {
+            "licenses": [
+              "CDDL-1.0"
+            ],
+            "name": "FreeBSD-ctf-lib",
+            "version": "15.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-devmatch",
+            "version": "15.1"
+          },
+          {
+            "licenses": [
+              "BSD-3-Clause"
+            ],
+            "name": "FreeBSD-dhclient",
+            "version": "15.1p4"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-fetch",
+            "version": "15.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-kerberos-lib",
+            "version": "15.1p8"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-libarchive",
+            "version": "15.1p7"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-libbsdstat",
+            "version": "15.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-libcasper",
+            "version": "15.1p4"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-libexecinfo",
+            "version": "15.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-libldns",
+            "version": "15.1p7"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-libmagic",
+            "version": "15.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-libucl",
+            "version": "15.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-locales",
+            "version": "15.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-mtree",
+            "version": "15.1p2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-ncurses-lib",
+            "version": "15.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-openssl",
+            "version": "15.1p7"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-openssl-lib",
+            "version": "15.1p7"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-pam-lib",
+            "version": "15.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-pkg-bootstrap",
+            "version": "15.1p7"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-rc",
+            "version": "15.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-resolvconf",
+            "version": "15.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-runtime",
+            "version": "15.1p8"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-tcpd",
+            "version": "15.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-ufs-lib",
+            "version": "15.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-utilities",
+            "version": "15.1p8"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-xz-lib",
+            "version": "15.1"
+          },
+          {
+            "licenses": [
+              "CDDL-1.0"
+            ],
+            "name": "FreeBSD-zfs-lib",
+            "version": "15.1p7"
+          },
+          {
+            "licenses": [
+              "Zlib"
+            ],
+            "name": "FreeBSD-zlib",
+            "version": "15.1"
+          },
+          {
+            "licenses": [
+              "PD"
+            ],
+            "name": "FreeBSD-zoneinfo",
+            "version": "15.1p7"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-zstd-lib",
+            "version": "15.1"
+          },
+          {
+            "licenses": [
+              "BSD3CLAUSE"
+            ],
+            "name": "Imath",
+            "version": "3.2.3_1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "aom",
+            "version": "3.15.3_1"
+          },
+          {
+            "licenses": [
+              "GPLv3+"
+            ],
+            "name": "bash",
+            "version": "5.3.20_1"
+          },
+          {
+            "licenses": [
+              "GPLv3",
+              "LGPL3"
+            ],
+            "name": "binutils",
+            "version": "2.44_2,1"
+          },
+          {
+            "licenses": [
+              "BSL"
+            ],
+            "name": "boost-libs",
+            "version": "1.92.0"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "brotli",
+            "version": "1.2.1_2,1"
+          },
+          {
+            "licenses": [
+              "MPL20"
+            ],
+            "name": "ca_root_nss",
+            "version": "3.135"
+          },
+          {
+            "licenses": [
+              "LGPL21",
+              "MPL11"
+            ],
+            "name": "cairo",
+            "version": "1.18.6_1,3"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dav1d",
+            "version": "1.5.5_1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "expat",
+            "version": "2.11.0_1"
+          },
+          {
+            "licenses": [
+              "LGPL3+",
+              "GPLv3+"
+            ],
+            "name": "ffmpeg",
+            "version": "9.0.2_5,1"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "fontconfig",
+            "version": "2.18.4,1"
+          },
+          {
+            "licenses": [
+              "GPLv2+",
+              "FTL"
+            ],
+            "name": "freetype2",
+            "version": "2.14.3_1"
+          },
+          {
+            "licenses": [
+              "LGPL21"
+            ],
+            "name": "fribidi",
+            "version": "1.0.18_1"
+          },
+          {
+            "licenses": [
+              "GPLv3",
+              "GPLv3RLE"
+            ],
+            "name": "gcc14",
+            "version": "14.2.0_8"
+          },
+          {
+            "licenses": [
+              "LGPL20+"
+            ],
+            "name": "gdk-pixbuf2",
+            "version": "2.44.1_1"
+          },
+          {
+            "licenses": [
+              "LGPL21+",
+              "GPLv3+"
+            ],
+            "name": "gettext-runtime",
+            "version": "1.0_2"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "giflib",
+            "version": "6.1.3_1"
+          },
+          {
+            "licenses": [
+              "LGPL20"
+            ],
+            "name": "glib",
+            "version": "2.88.3_1,2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE",
+              "MIT",
+              "APACHE20",
+              "BSD3CLAUSE",
+              "GPLv3+"
+            ],
+            "name": "glslang",
+            "version": "16.7.0_1"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "gmmlib",
+            "version": "22.10.2"
+          },
+          {
+            "licenses": [
+              "LGPL3"
+            ],
+            "name": "gmp",
+            "version": "6.3.0_1"
+          },
+          {
+            "licenses": [
+              "LGPL21+",
+              "GPLv3+"
+            ],
+            "name": "gnutls",
+            "version": "3.8.14_1"
+          },
+          {
+            "licenses": [
+              "MPL20",
+              "LGPL21",
+              "GPLv2"
+            ],
+            "name": "graphite2",
+            "version": "1.3.15_2"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "harfbuzz",
+            "version": "15.2.0_1"
+          },
+          {
+            "licenses": [
+              "APACHE20"
+            ],
+            "name": "highway",
+            "version": "1.4.0"
+          },
+          {
+            "licenses": [
+              "GPL-2.0-or-later"
+            ],
+            "name": "hwdata",
+            "version": "0.414,1"
+          },
+          {
+            "licenses": [
+              "BSD3CLAUSE"
+            ],
+            "name": "hwloc2",
+            "version": "2.16.0"
+          },
+          {
+            "licenses": [
+              "BSD-3-Clause",
+              "Unicode-3.0"
+            ],
+            "name": "icu",
+            "version": "76.1_1,1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "indexinfo",
+            "version": "0.3.1_1"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "intel-compute-runtime-llvm22",
+            "version": "26.44.40734.8"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "intel-graphics-compiler-llvm22",
+            "version": "2.43.9"
+          },
+          {
+            "licenses": [
+              "GPLv2+"
+            ],
+            "name": "jbigkit",
+            "version": "2.1_3"
+          },
+          {
+            "licenses": [
+              "BSD3CLAUSE",
+              "IJG",
+              "ZLIB"
+            ],
+            "name": "jpeg-turbo",
+            "version": "3.2.1_1"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "jq",
+            "version": "1.8.2_1"
+          },
+          {
+            "licenses": [
+              "LGPL20+"
+            ],
+            "name": "lame",
+            "version": "4.1"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "lcms2",
+            "version": "2.20_1"
+          },
+          {
+            "licenses": [
+              "APACHE20"
+            ],
+            "name": "lerc",
+            "version": "4.3.1"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "level-zero",
+            "version": "1.36.0"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "libX11",
+            "version": "1.8.14_1,1"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "libXau",
+            "version": "1.0.12"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "libXdmcp",
+            "version": "1.1.5_1"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "libXext",
+            "version": "1.3.7_1,1"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "libXfixes",
+            "version": "6.0.2_1"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "libXft",
+            "version": "2.3.9"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "libXrandr",
+            "version": "1.5.5_1"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "libXrender",
+            "version": "0.9.13_1"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "libXv",
+            "version": "1.0.13_1,1"
+          },
+          {
+            "licenses": [
+              "ISCL"
+            ],
+            "name": "libass",
+            "version": "0.17.5_1"
+          },
+          {
+            "licenses": [
+              "LGPL21"
+            ],
+            "name": "libbluray",
+            "version": "1.5.1_1,1"
+          },
+          {
+            "licenses": [
+              "LGPL21+"
+            ],
+            "name": "libdatrie",
+            "version": "0.2.14_1"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "libdeflate",
+            "version": "1.26"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "libdrm",
+            "version": "2.4.134,1"
+          },
+          {
+            "licenses": [
+              "GPLv2"
+            ],
+            "name": "libdvdnav",
+            "version": "7.0.0"
+          },
+          {
+            "licenses": [
+              "GPLv2"
+            ],
+            "name": "libdvdread",
+            "version": "7.1.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "libedit",
+            "version": "3.1.20260512_1,1"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "libepoll-shim",
+            "version": "0.0.20240608"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "libffi",
+            "version": "3.8.2"
+          },
+          {
+            "licenses": [
+              "MIT",
+              "APACHE20"
+            ],
+            "name": "libglvnd",
+            "version": "1.7.0"
+          },
+          {
+            "licenses": [
+              "GPLv3"
+            ],
+            "name": "libiconv",
+            "version": "1.18_1"
+          },
+          {
+            "licenses": [
+              "GPLv3"
+            ],
+            "name": "libidn2",
+            "version": "2.3.8"
+          },
+          {
+            "licenses": [
+              "BSD3CLAUSE"
+            ],
+            "name": "libjxl",
+            "version": "0.13.0_1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE",
+              "GPLv2"
+            ],
+            "name": "liblz4",
+            "version": "1.11.1_1,1"
+          },
+          {
+            "licenses": [
+              "BSD3CLAUSE"
+            ],
+            "name": "libogg",
+            "version": "1.3.6,4"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "libpciaccess",
+            "version": "0.19"
+          },
+          {
+            "licenses": [
+              "LGPL21+"
+            ],
+            "name": "libplacebo",
+            "version": "7.387.0"
+          },
+          {
+            "licenses": [
+              "LGPL20"
+            ],
+            "name": "librsvg2-rust",
+            "version": "2.63.4_1"
+          },
+          {
+            "licenses": [
+              "GPLv3",
+              "LGPL21+"
+            ],
+            "name": "libtasn1",
+            "version": "4.21.0_1"
+          },
+          {
+            "licenses": [
+              "LGPL21+"
+            ],
+            "name": "libthai",
+            "version": "0.1.30"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "libudev-devd",
+            "version": "0.7.0"
+          },
+          {
+            "licenses": [
+              "LGPL21"
+            ],
+            "name": "libudfread",
+            "version": "1.2.0_1"
+          },
+          {
+            "licenses": [
+              "ZLIB"
+            ],
+            "name": "libunibreak",
+            "version": "7.0,1"
+          },
+          {
+            "licenses": [
+              "GPLv2",
+              "GFDL",
+              "LGPL3+"
+            ],
+            "name": "libunistring",
+            "version": "1.5"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "libunwind",
+            "version": "20250904_1"
+          },
+          {
+            "licenses": [
+              "LGPL21",
+              "GPLv2"
+            ],
+            "name": "libv4l",
+            "version": "1.23.0_5"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "libva",
+            "version": "2.24.1"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "libvdpau",
+            "version": "1.5"
+          },
+          {
+            "licenses": [
+              "BSD3CLAUSE"
+            ],
+            "name": "libvorbis",
+            "version": "1.3.7_3,3"
+          },
+          {
+            "licenses": [
+              "BSD3CLAUSE"
+            ],
+            "name": "libvpx",
+            "version": "1.17.0_1"
+          },
+          {
+            "licenses": [
+              "GPLv2"
+            ],
+            "name": "libx264",
+            "version": "0.165.3223_1"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "libxcb",
+            "version": "1.17.0_1"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "libxml2",
+            "version": "2.15.4_1"
+          },
+          {
+            "licenses": [
+              "PD",
+              "MIT",
+              "BSD3CLAUSE",
+              "LLVM",
+              "LLVM2",
+              "REGEX"
+            ],
+            "name": "llvm22",
+            "version": "22.1.8_3"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "lua54",
+            "version": "5.4.8_1"
+          },
+          {
+            "licenses": [
+              "GPLv2"
+            ],
+            "name": "lzo2",
+            "version": "2.10_3"
+          },
+          {
+            "licenses": [
+              "LGPL3+"
+            ],
+            "name": "mpc",
+            "version": "1.4.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "mpdecimal",
+            "version": "4.0.1"
+          },
+          {
+            "licenses": [
+              "LGPL3+"
+            ],
+            "name": "mpfr",
+            "version": "4.2.2,1"
+          },
+          {
+            "licenses": [
+              "LGPL21"
+            ],
+            "name": "mpg123",
+            "version": "1.34.0"
+          },
+          {
+            "licenses": [
+              "GPLv2+",
+              "LGPL3"
+            ],
+            "name": "nettle",
+            "version": "3.10.2_1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "ocl-icd",
+            "version": "2.3.5"
+          },
+          {
+            "licenses": [
+              "APACHE20"
+            ],
+            "name": "onetbb",
+            "version": "2023.2.0"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "oniguruma",
+            "version": "6.9.10_1"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "onnxruntime",
+            "version": "1.32.0"
+          },
+          {
+            "licenses": [
+              "BSD3CLAUSE"
+            ],
+            "name": "openblas",
+            "version": "0.3.34_2,2"
+          },
+          {
+            "licenses": [
+              "APACHE20"
+            ],
+            "name": "opencl",
+            "version": "3.1.1_1"
+          },
+          {
+            "licenses": [
+              "NCSA"
+            ],
+            "name": "opencl-clang-llvm22",
+            "version": "22.1.0"
+          },
+          {
+            "licenses": [
+              "BSD3CLAUSE"
+            ],
+            "name": "openexr",
+            "version": "3.4.19_1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "openjph",
+            "version": "0.33.0"
+          },
+          {
+            "licenses": [
+              "APACHE20"
+            ],
+            "name": "openvino",
+            "version": "2026.1.2"
+          },
+          {
+            "licenses": [
+              "BSD3CLAUSE"
+            ],
+            "name": "opus",
+            "version": "1.6.1_1"
+          },
+          {
+            "licenses": [
+              "BSD3CLAUSE"
+            ],
+            "name": "p11-kit",
+            "version": "0.26.6_1"
+          },
+          {
+            "licenses": [
+              "LGPL21+"
+            ],
+            "name": "pango",
+            "version": "1.59.0"
+          },
+          {
+            "licenses": [
+              "BSD3CLAUSE"
+            ],
+            "name": "pcre2",
+            "version": "10.49_1"
+          },
+          {
+            "licenses": [
+              "Artistic-dist",
+              "GPL-1.0-only"
+            ],
+            "name": "perl5",
+            "version": "5.42.3_1"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "pixman",
+            "version": "0.46.4_1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg",
+            "version": "2.9.4"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.3"
+          },
+          {
+            "licenses": [
+              "libpng-2.0"
+            ],
+            "name": "png",
+            "version": "1.6.59_2"
+          },
+          {
+            "licenses": [
+              "BSL"
+            ],
+            "name": "py312-boost-libs",
+            "version": "1.92.0"
+          },
+          {
+            "licenses": [
+              "BSD3CLAUSE"
+            ],
+            "name": "py312-numpy",
+            "version": "2.4.6_2,1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE",
+              "APACHE20"
+            ],
+            "name": "py312-packaging",
+            "version": "26.4"
+          },
+          {
+            "licenses": [
+              "PSFL"
+            ],
+            "name": "python312",
+            "version": "3.12.16_1"
+          },
+          {
+            "licenses": [
+              "GPLv3"
+            ],
+            "name": "readline",
+            "version": "8.3.6_1"
+          },
+          {
+            "licenses": [
+              "APACHE20"
+            ],
+            "name": "shaderc",
+            "version": "2026.5"
+          },
+          {
+            "licenses": [
+              "GPLv2"
+            ],
+            "name": "shared-mime-info",
+            "version": "2.4_2"
+          },
+          {
+            "licenses": [
+              "NCSA"
+            ],
+            "name": "spirv-llvm-translator-llvm22",
+            "version": "22.1.9"
+          },
+          {
+            "licenses": [
+              "APACHE20"
+            ],
+            "name": "spirv-tools",
+            "version": "2026.5"
+          },
+          {
+            "licenses": [
+              "LGPL21"
+            ],
+            "name": "srt",
+            "version": "1.5.7_1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE",
+              "MIT",
+              "BSD3CLAUSE"
+            ],
+            "name": "svt-av1",
+            "version": "4.3.1"
+          },
+          {
+            "licenses": [
+              "BSD3CLAUSE"
+            ],
+            "name": "tiff",
+            "version": "4.7.2_1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE+PATENT"
+            ],
+            "name": "vmaf",
+            "version": "3.2.1"
+          },
+          {
+            "licenses": [
+              "APACHE20"
+            ],
+            "name": "vulkan-loader",
+            "version": "1.4.369"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "wayland",
+            "version": "1.26.0_1"
+          },
+          {
+            "licenses": [
+              "BSD3CLAUSE"
+            ],
+            "name": "webp",
+            "version": "1.6.0"
+          },
+          {
+            "licenses": [
+              "GPLv2+"
+            ],
+            "name": "x265",
+            "version": "4.3_1"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "xorgproto",
+            "version": "2026.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "xxhash",
+            "version": "0.8.4"
+          },
+          {
+            "licenses": [
+              "BSD3CLAUSE",
+              "GPLv2"
+            ],
+            "name": "zstd",
+            "version": "1.6.0_1"
+          }
+        ],
+        "go": [
+          {
+            "name": "cloud.google.com/go/compute/metadata",
+            "purl": "",
+            "version": "v0.10.0"
+          },
+          {
+            "name": "filippo.io/edwards25519",
+            "purl": "",
+            "version": "v1.2.0"
+          },
+          {
+            "name": "github.com/bahlo/generic-list-go",
+            "purl": "",
+            "version": "v0.2.0"
+          },
+          {
+            "name": "github.com/beorn7/perks",
+            "purl": "",
+            "version": "v1.0.1"
+          },
+          {
+            "name": "github.com/buger/jsonparser",
+            "purl": "",
+            "version": "v1.6.1"
+          },
+          {
+            "name": "github.com/cespare/xxhash/v2",
+            "purl": "",
+            "version": "v2.3.0"
+          },
+          {
+            "name": "github.com/creack/pty",
+            "purl": "",
+            "version": "v1.1.24"
+          },
+          {
+            "name": "github.com/eclipse/paho.golang",
+            "purl": "",
+            "version": "v0.23.0"
+          },
+          {
+            "name": "github.com/eclipse/paho.mqtt.golang",
+            "purl": "",
+            "version": "v1.5.1"
+          },
+          {
+            "name": "github.com/fsnotify/fsnotify",
+            "purl": "",
+            "version": "v1.10.1"
+          },
+          {
+            "name": "github.com/getsentry/sentry-go",
+            "purl": "",
+            "version": "v0.50.0"
+          },
+          {
+            "name": "github.com/go-chi/chi/v5",
+            "purl": "",
+            "version": "v5.5.0"
+          },
+          {
+            "name": "github.com/go-sql-driver/mysql",
+            "purl": "",
+            "version": "v1.10.2"
+          },
+          {
+            "name": "github.com/go-viper/mapstructure/v2",
+            "purl": "",
+            "version": "v2.5.0"
+          },
+          {
+            "name": "github.com/golang-jwt/jwt/v5",
+            "purl": "",
+            "version": "v5.3.1"
+          },
+          {
+            "name": "github.com/google/uuid",
+            "purl": "",
+            "version": "v1.6.0"
+          },
+          {
+            "name": "github.com/gorilla/mux",
+            "purl": "",
+            "version": "v1.8.1"
+          },
+          {
+            "name": "github.com/gorilla/securecookie",
+            "purl": "",
+            "version": "v1.1.2"
+          },
+          {
+            "name": "github.com/gorilla/sessions",
+            "purl": "",
+            "version": "v1.4.0"
+          },
+          {
+            "name": "github.com/gorilla/websocket",
+            "purl": "",
+            "version": "v1.5.3"
+          },
+          {
+            "name": "github.com/invopop/jsonschema",
+            "purl": "",
+            "version": "v0.14.0"
+          },
+          {
+            "name": "github.com/jinzhu/inflection",
+            "purl": "",
+            "version": "v1.0.0"
+          },
+          {
+            "name": "github.com/jinzhu/now",
+            "purl": "",
+            "version": "v1.1.5"
+          },
+          {
+            "name": "github.com/klauspost/cpuid/v2",
+            "purl": "",
+            "version": "v2.4.2"
+          },
+          {
+            "name": "github.com/labstack/echo/v4",
+            "purl": "",
+            "version": "v4.16.6"
+          },
+          {
+            "name": "github.com/labstack/gommon",
+            "purl": "",
+            "version": "v0.5.0"
+          },
+          {
+            "name": "github.com/markbates/going",
+            "purl": "",
+            "version": "v1.0.3"
+          },
+          {
+            "name": "github.com/mattn/go-colorable",
+            "purl": "",
+            "version": "v0.1.16"
+          },
+          {
+            "name": "github.com/mattn/go-isatty",
+            "purl": "",
+            "version": "v0.0.24"
+          },
+          {
+            "name": "github.com/mattn/go-sqlite3",
+            "purl": "",
+            "version": "v1.14.53"
+          },
+          {
+            "name": "github.com/munnerz/goautoneg",
+            "purl": "",
+            "version": "v0.0.0-20191010083416-a7dc8b61c822"
+          },
+          {
+            "name": "github.com/nicholas-fedor/shoutrrr",
+            "purl": "",
+            "version": "v0.24.0"
+          },
+          {
+            "name": "github.com/pandatix/go-abnf",
+            "purl": "",
+            "version": "v0.5.5"
+          },
+          {
+            "name": "github.com/pb33f/go-yaml",
+            "purl": "",
+            "version": "v0.2.0"
+          },
+          {
+            "name": "github.com/pb33f/ordered-map/v2",
+            "purl": "",
+            "version": "v2.3.2"
+          },
+          {
+            "name": "github.com/pelletier/go-toml/v2",
+            "purl": "",
+            "version": "v2.4.3"
+          },
+          {
+            "name": "github.com/prometheus/client_golang",
+            "purl": "",
+            "version": "v1.25.0"
+          },
+          {
+            "name": "github.com/prometheus/client_model",
+            "purl": "",
+            "version": "v0.6.3"
+          },
+          {
+            "name": "github.com/prometheus/common",
+            "purl": "",
+            "version": "v0.74.0"
+          },
+          {
+            "name": "github.com/prometheus/procfs",
+            "purl": "",
+            "version": "v0.23.0"
+          },
+          {
+            "name": "github.com/ringsaturn/orb",
+            "purl": "",
+            "version": "v0.15.0"
+          },
+          {
+            "name": "github.com/ringsaturn/tzf",
+            "purl": "",
+            "version": "v1.2.5"
+          },
+          {
+            "name": "github.com/ringsaturn/tzf-dist",
+            "purl": "",
+            "version": "v0.0.2026-c-fix1"
+          },
+          {
+            "name": "github.com/sagikazarmark/locafero",
+            "purl": "",
+            "version": "v0.12.0"
+          },
+          {
+            "name": "github.com/shirou/gopsutil/v3",
+            "purl": "",
+            "version": "v3.24.5"
+          },
+          {
+            "name": "github.com/sj14/astral",
+            "purl": "",
+            "version": "v0.2.3"
+          },
+          {
+            "name": "github.com/smallnest/ringbuffer",
+            "purl": "",
+            "version": "v0.2.1"
+          },
+          {
+            "name": "github.com/spf13/afero",
+            "purl": "",
+            "version": "v1.15.0"
+          },
+          {
+            "name": "github.com/spf13/cast",
+            "purl": "",
+            "version": "v1.10.0"
+          },
+          {
+            "name": "github.com/spf13/cobra",
+            "purl": "",
+            "version": "v1.10.2"
+          },
+          {
+            "name": "github.com/spf13/pflag",
+            "purl": "",
+            "version": "v1.1.0"
+          },
+          {
+            "name": "github.com/spf13/viper",
+            "purl": "",
+            "version": "v1.21.0"
+          },
+          {
+            "name": "github.com/subosito/gotenv",
+            "purl": "",
+            "version": "v1.6.0"
+          },
+          {
+            "name": "github.com/tidwall/geoindex",
+            "purl": "",
+            "version": "v1.7.0"
+          },
+          {
+            "name": "github.com/tidwall/rtree",
+            "purl": "",
+            "version": "v1.11.1"
+          },
+          {
+            "name": "github.com/tklauser/go-sysconf",
+            "purl": "",
+            "version": "v0.4.0"
+          },
+          {
+            "name": "github.com/tphakala/birdnet-go",
+            "purl": "",
+            "version": ""
+          },
+          {
+            "name": "github.com/tphakala/go-aac",
+            "purl": "",
+            "version": "v0.7.2"
+          },
+          {
+            "name": "github.com/tphakala/go-audio-dsp",
+            "purl": "",
+            "version": "v0.12.0"
+          },
+          {
+            "name": "github.com/tphakala/go-audio-resampler",
+            "purl": "",
+            "version": "v1.9.0"
+          },
+          {
+            "name": "github.com/tphakala/go-audio-stream",
+            "purl": "",
+            "version": "v0.6.0"
+          },
+          {
+            "name": "github.com/tphakala/go-flac",
+            "purl": "",
+            "version": "v1.4.0"
+          },
+          {
+            "name": "github.com/tphakala/go-hls",
+            "purl": "",
+            "version": "v0.1.0"
+          },
+          {
+            "name": "github.com/tphakala/go-m4a",
+            "purl": "",
+            "version": "v0.9.0"
+          },
+          {
+            "name": "github.com/tphakala/go-mp3",
+            "purl": "",
+            "version": "v0.4.0"
+          },
+          {
+            "name": "github.com/tphakala/go-opus",
+            "purl": "",
+            "version": "v1.4.0"
+          },
+          {
+            "name": "github.com/tphakala/go-wav",
+            "purl": "",
+            "version": "v1.1.1"
+          },
+          {
+            "name": "github.com/tphakala/goth",
+            "purl": "",
+            "version": "v0.0.0-20261115131308-6aa0c19a04c2"
+          },
+          {
+            "name": "github.com/tphakala/malgo",
+            "purl": "",
+            "version": "v0.11.25-birdnet.1"
+          },
+          {
+            "name": "github.com/tphakala/simd",
+            "purl": "",
+            "version": "v1.16.0"
+          },
+          {
+            "name": "github.com/valyala/bytebufferpool",
+            "purl": "",
+            "version": "v1.0.0"
+          },
+          {
+            "name": "github.com/valyala/fasttemplate",
+            "purl": "",
+            "version": "v1.2.2"
+          },
+          {
+            "name": "github.com/yalue/onnxruntime_go",
+            "purl": "",
+            "version": "v1.38.0"
+          },
+          {
+            "name": "go.yaml.in/yaml/v3",
+            "purl": "",
+            "version": "v3.0.6"
+          },
+          {
+            "name": "golang.org/x/crypto",
+            "purl": "",
+            "version": "v0.59.0"
+          },
+          {
+            "name": "golang.org/x/image",
+            "purl": "",
+            "version": "v0.48.0"
+          },
+          {
+            "name": "golang.org/x/net",
+            "purl": "",
+            "version": "v0.63.0"
+          },
+          {
+            "name": "golang.org/x/oauth2",
+            "purl": "",
+            "version": "v0.38.0"
+          },
+          {
+            "name": "golang.org/x/sync",
+            "purl": "",
+            "version": "v0.25.0"
+          },
+          {
+            "name": "golang.org/x/sys",
+            "purl": "",
+            "version": "v0.50.0"
+          },
+          {
+            "name": "golang.org/x/term",
+            "purl": "",
+            "version": "v0.48.0"
+          },
+          {
+            "name": "golang.org/x/text",
+            "purl": "",
+            "version": "v0.44.0"
+          },
+          {
+            "name": "golang.org/x/time",
+            "purl": "",
+            "version": "v0.16.0"
+          },
+          {
+            "name": "google.golang.org/protobuf",
+            "purl": "",
+            "version": "v1.36.12"
+          },
+          {
+            "name": "gopkg.in/yaml.v3",
+            "purl": "",
+            "version": "v3.0.1"
+          },
+          {
+            "name": "gorm.io/driver/mysql",
+            "purl": "",
+            "version": "v1.6.0"
+          },
+          {
+            "name": "gorm.io/driver/sqlite",
+            "purl": "",
+            "version": "v1.6.0"
+          },
+          {
+            "name": "gorm.io/gorm",
+            "purl": "",
+            "version": "v1.31.2"
+          },
+          {
+            "name": "mellium.im/reader",
+            "purl": "",
+            "version": "v0.1.0"
+          },
+          {
+            "name": "mellium.im/sasl",
+            "purl": "",
+            "version": "v0.3.2"
+          },
+          {
+            "name": "mellium.im/xmlstream",
+            "purl": "",
+            "version": "v0.15.4"
+          },
+          {
+            "name": "mellium.im/xmpp",
+            "purl": "",
+            "version": "v0.23.0"
+          },
+          {
+            "name": "stdlib",
+            "purl": "",
+            "version": "v1.27.5"
+          }
+        ],
+        "java": [],
+        "node": [
+          {
+            "name": "js",
+            "purl": "",
+            "version": "1.0.0"
+          }
+        ],
+        "php": [],
+        "python": [
+          {
+            "name": "numpy",
+            "purl": "",
+            "version": "2.4.6"
+          },
+          {
+            "name": "packaging",
+            "purl": "",
+            "version": "26.4"
+          }
+        ],
+        "ruby": [],
+        "rust": []
+      },
+      "source": "pkg",
+      "summary": {
+        "dotnet": 0,
+        "freebsd": 166,
+        "go": 93,
+        "java": 0,
+        "node": 1,
+        "php": 0,
+        "python": 2,
+        "ruby": 0,
+        "rust": 0,
+        "total": 262
+      }
+    }
+  }
+}
