@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-17T17:53:28Z",
+  "generated": "2026-12-17T22:20:54Z",
   "image": "birdnet-go",
   "tags": {
     "pkg-latest": {
       "app_version": "20261122",
       "arch": "amd64",
-      "generated": "2026-12-17T17:51:30Z",
+      "generated": "2026-12-17T22:19:22Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -688,7 +688,7 @@
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.2"
+            "version": "3.8.3"
           },
           {
             "licenses": [
@@ -696,7 +696,7 @@
               "APACHE20"
             ],
             "name": "libglvnd",
-            "version": "1.7.0"
+            "version": "1.7.1"
           },
           {
             "licenses": [
@@ -994,7 +994,7 @@
               "APACHE20"
             ],
             "name": "openvino",
-            "version": "2026.1.2"
+            "version": "2026.1.2_1"
           },
           {
             "licenses": [
