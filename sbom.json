@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-17T22:20:54Z",
+  "generated": "2026-12-18T22:23:04Z",
   "image": "birdnet-go",
   "tags": {
     "pkg-latest": {
       "app_version": "20261122",
       "arch": "amd64",
-      "generated": "2026-12-17T22:19:22Z",
+      "generated": "2026-12-18T22:20:31Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -292,6 +292,13 @@
           },
           {
             "licenses": [
+              "CC-BY-NC-SA-4.0"
+            ],
+            "name": "birdnet-go",
+            "version": "20261122"
+          },
+          {
+            "licenses": [
               "BSL"
             ],
             "name": "boost-libs",
@@ -555,7 +562,7 @@
               "MIT"
             ],
             "name": "level-zero",
-            "version": "1.36.0"
+            "version": "1.37.0"
           },
           {
             "licenses": [
@@ -753,7 +760,7 @@
               "LGPL20"
             ],
             "name": "librsvg2-rust",
-            "version": "2.63.4_1"
+            "version": "2.63.4_2"
           },
           {
             "licenses": [
@@ -1699,7 +1706,7 @@
       "source": "pkg",
       "summary": {
         "dotnet": 0,
-        "freebsd": 166,
+        "freebsd": 167,
         "go": 93,
         "java": 0,
         "node": 1,
@@ -1707,7 +1714,7 @@
         "python": 2,
         "ruby": 0,
         "rust": 0,
-        "total": 262
+        "total": 263
       }
     }
   }

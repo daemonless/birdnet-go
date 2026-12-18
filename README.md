@@ -20,9 +20,10 @@ Self-hosted realtime soundscape analyzer for birds and wildlife powered by BirdN
 
 ## Hardware Acceleration (Intel iGPU via OpenVINO)
 
-This image compiles BirdNET-Go with OpenVINO (`-tags notflite,noembed,openvino`)
-and bundles ONNX Runtime, FFmpeg, Intel Compute Runtime (`intel-compute-runtime`),
-Level Zero, and OpenCL ICD. By default, inference runs on CPU and works on any host.
+This image installs `audio/birdnet-go` from FreeBSD packages (built with
+OpenVINO and FFmpeg support) and bundles ONNX Runtime, FFmpeg, Intel Compute
+Runtime (`intel-compute-runtime`), Level Zero, and OpenCL ICD. By default,
+inference runs on CPU and works on any host.
 
 To offload inference to an Intel Gen12+ iGPU (such as Alder Lake-N N95/N100)
 on FreeBSD:
@@ -218,7 +219,7 @@ Open `http://<server>:8080` from another machine (the server's own browser can't
 ## Version Tags
 | Tag | Description | Best For |
 | :--- | :--- | :--- |
-| `latest` | **FreeBSD Latest**. Built with OpenVINO, Intel GPU Compute Runtime (Level Zero / OpenCL), ONNX Runtime, and FFmpeg. | Most users — recommended. |
+| `latest` | **FreeBSD Latest**. Installed from FreeBSD packages with OpenVINO, Intel GPU Compute Runtime (Level Zero / OpenCL), ONNX Runtime, and FFmpeg. | Most users — recommended. |
 | `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Production stability. |
 | `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
 
