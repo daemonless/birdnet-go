@@ -1,42 +1,15 @@
+# audio/birdnet-go, devel/openvino, and lang/intel-compute-runtime are in FreeBSD latest
 ARG BASE_VERSION=15-latest
-FROM ghcr.io/daemonless/base-exec:${BASE_VERSION} AS builder
-
-# Compile BirdNET-Go from upstream tag until audio/birdnet-go lands in FreeBSD pkg.
-ARG APP_VERSION="20261122"
-
-RUN pkg update && \
-    pkg install -y go node22 npm-node22 openvino ca_root_nss \
-      FreeBSD-clang FreeBSD-clang-dev FreeBSD-lld FreeBSD-toolchain FreeBSD-clibs-dev && \
-    pkg clean -ay && \
-    rm -rf /var/cache/pkg/* /var/db/pkg/repos/* /var/db/pkg/repo-*.sqlite
-
-WORKDIR /src
-RUN fetch -qo /tmp/birdnet-go.tar.gz "https://github.com/tphakala/birdnet-go/archive/refs/tags/${APP_VERSION}.tar.gz" && \
-    tar -xzf /tmp/birdnet-go.tar.gz --strip-components=1 -C /src && \
-    rm -f /tmp/birdnet-go.tar.gz
-
-COPY patches/ /tmp/patches/
-RUN mkdir -p /out && \
-    c++ -std=c++17 -O2 -shared -fPIC /tmp/patches/openvino_any_fix.cpp -o /out/libopenvino_any_fix.so && \
-    cp /tmp/patches/resource_monitor_freebsd.go /src/internal/datastore/resource_monitor_freebsd.go && \
-    patch -p0 -d /src < /tmp/patches/patch-internal_audiocore_ffmpeg_stream__unix.go && \
-    patch -p0 -d /src < /tmp/patches/patch-internal_diskmanager_disk__usage__unix.go && \
-    rm -rf /tmp/patches
-
-RUN cd /src/frontend && npm ci && npm run build
-
-RUN CGO_ENABLED=1 CGO_CFLAGS="-I/usr/local/include" CGO_LDFLAGS="-L/usr/local/lib" \
-      go build -trimpath -tags "notflite,noembed,openvino" \
-      -ldflags="-s -w -X 'main.version=${APP_VERSION}'" \
-      -o /out/birdnet-go . && \
-    echo "${APP_VERSION}" > /out/version && \
-    chmod -R a+rX /out && \
-    chmod 755 /out/birdnet-go /out/libopenvino_any_fix.so
-
 FROM ghcr.io/daemonless/base-exec:${BASE_VERSION}
 
 ARG FREEBSD_ARCH=amd64
-ARG PACKAGES="openvino onnxruntime ffmpeg lang/intel-compute-runtime level-zero ocl-icd ca_root_nss"
+ARG PKG_NAME="birdnet-go"
+ARG PACKAGES="${PKG_NAME} openvino onnxruntime ffmpeg lang/intel-compute-runtime level-zero ocl-icd ca_root_nss"
+ARG UPSTREAM_URL="https://api.github.com/repos/tphakala/birdnet-go/releases/latest"
+ARG UPSTREAM_JQ=".tag_name"
+ARG HEALTHCHECK_ENDPOINT="http://127.0.0.1:8080/api/v2/health"
+
+ENV HEALTHCHECK_URL="${HEALTHCHECK_ENDPOINT}"
 
 # --- Metadata (Injected by Generator) ---
 LABEL org.opencontainers.image.title="{{ title }}" \
@@ -48,9 +21,14 @@ LABEL org.opencontainers.image.title="{{ title }}" \
       org.opencontainers.image.authors="daemonless" \
       io.daemonless.category="{{ category }}" \
       io.daemonless.port="8080" \
+      io.daemonless.volumes="/config" \
       io.daemonless.arch="${FREEBSD_ARCH}" \
       io.daemonless.pkg-source="pkg" \
-      io.daemonless.packages="${PACKAGES}"
+      io.daemonless.pkg-name="${PKG_NAME}" \
+      io.daemonless.packages="${PACKAGES}" \
+      io.daemonless.upstream-url="${UPSTREAM_URL}" \
+      io.daemonless.upstream-jq="${UPSTREAM_JQ}" \
+      io.daemonless.healthcheck-url="${HEALTHCHECK_ENDPOINT}"
 
 # Keep toolchain tier active except libclang-cpp.so and clang OpenCL headers,
 # which intel-compute-runtime's libopencl-clang.so dlopens at runtime for GPU JIT.
@@ -61,13 +39,15 @@ RUN pkg-slim enable && \
       > /usr/local/etc/pkg/daemonless-slim.d/30-toolchain.conf && \
     pkg update && \
     pkg install -y ${PACKAGES} && \
+    mkdir -p /app /config && \
+    pkg query '%v' "${PKG_NAME}" > /app/version && \
+    chmod -R a+rX /app && \
+    pw usermod bsd -d /config && \
+    chown -R bsd:bsd /config && \
     pkg clean -ay && \
     rm -rf /var/cache/pkg/* /var/db/pkg/repos/* /var/db/pkg/repo-*.sqlite
 
-RUN mkdir -p /app /config
-COPY --from=builder /out/birdnet-go /usr/local/bin/birdnet-go
-COPY --from=builder /out/libopenvino_any_fix.so /usr/local/lib/libopenvino_any_fix.so
-COPY --from=builder /out/version /app/version
+ENV HOME=/config
 
 COPY root/ /
 RUN chmod +x /daemonless/libexec/birdnet-go /daemonless/init.d/* /healthz

@@ -5,9 +5,6 @@ export HOME=/config
 export XDG_CONFIG_HOME=/config
 export XDG_DATA_HOME=/config
 export XDG_CACHE_HOME=/config/cache
-if [ -f /usr/local/lib/libopenvino_any_fix.so ]; then
-    export LD_PRELOAD="/usr/local/lib/libopenvino_any_fix.so${LD_PRELOAD:+:$LD_PRELOAD}"
-fi
 
 cd /config
 if [ -f /config/config.yaml ]; then

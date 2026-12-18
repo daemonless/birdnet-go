@@ -7,12 +7,12 @@ build:
   variants:
     - tag: pkg-latest
       containerfile: Containerfile.pkg
-      # openvino and intel-compute-runtime are in FreeBSD latest; alias pkg and latest until quarterly picks up audio/birdnet-go.
-      aliases: ["pkg", "latest"]
+      # audio/birdnet-go, openvino, and intel-compute-runtime are in FreeBSD latest; alias pkg and latest until quarterly catches up.
+      aliases: ["pkg", "latest", "{version}"]
       default: true
       args:
         BASE_VERSION: "15-latest"
-      tag_desc: "**FreeBSD Latest**. Built with OpenVINO, Intel GPU Compute Runtime (Level Zero / OpenCL), ONNX Runtime, and FFmpeg."
+      tag_desc: "**FreeBSD Latest**. Installed from FreeBSD packages with OpenVINO, Intel GPU Compute Runtime (Level Zero / OpenCL), ONNX Runtime, and FFmpeg."
 
 cit:
   mode: health
