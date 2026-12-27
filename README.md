@@ -37,35 +37,17 @@ on FreeBSD:
    ls -la /dev/dri
    ```
 
-2. Expose `/dev/dri` (`0755`) and `/dev/drm/*` (`0666`) to container jails
-   in `/etc/devfs.rules` and restart `devfs` (Podman on FreeBSD mounts
-   `/dev` with ruleset `4`; AppJail templates can reference `61182`):
-   ```ini
-   [devfsrules_jail=4]
-   add include $devfsrules_hide_all
-   add include $devfsrules_unhide_basic
-   add include $devfsrules_unhide_login
-   add path fuse unhide
-   add path zfs unhide
-   add path 'bpf*' unhide
-   add path 'dri' unhide mode 0755
-   add path 'dri/*' unhide mode 0666
-   add path 'drm' unhide mode 0755
-   add path 'drm/*' unhide mode 0666
-
-   [devfsrules_jails_gpu=61182]
-   add include $devfsrules_hide_all
-   add include $devfsrules_unhide_basic
-   add include $devfsrules_unhide_login
-   add path 'bpf*' unhide
-   add path 'dri' unhide mode 0755
-   add path 'dri/*' unhide mode 0666
-   add path 'drm' unhide mode 0755
-   add path 'drm/*' unhide mode 0666
-   ```
-   ```sh
-   service devfs restart
-   ```
+2. Pass the render node into the container:
+   - **With fjord:** Enable **Use host GPU** during install (or in Stack
+     Settings). Fjord configures FreeBSD Podman via OCI CDI
+     (`/var/run/cdi/fjord-gpu.json`, exposing only `/dev/dri/renderD*` and
+     mode `0660` `/dev/drm/*` without modifying `/etc/devfs.rules`) and
+     FreeBSD AppJail via per-jail devfs rules, and sets `VIDEO_GID`
+     automatically.
+   - **Standalone Podman on FreeBSD:** Create a CDI spec in `/var/run/cdi/`
+     with `devfs` mount rules unhiding `dri`, `dri/renderD*`, `drm`, and
+     `drm/<N>` (`mode 0660 group 44`), then run with
+     `--device <kind>=all -e VIDEO_GID=44`.
 
 3. Enable OpenVINO GPU in `/config/config.yaml` (or in the BirdNET-Go Web UI
    under **Settings -> BirdNET Model**):
